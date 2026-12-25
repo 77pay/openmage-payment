@@ -1,10 +1,15 @@
 {
     "name": "77pay/openmage-payment",
-    "description": "77 Pay hosted cryptocurrency checkout and payment reconciliation for OpenMage",
+    "description": "Accept BTC, ETH, USDT and USDC with 77 Pay. Network options include Ethereum, TRON and Solana. Enable automatic conversion to stablecoins. Fees range from 0.3% to 1%.",
     "type": "magento-module",
     "license": "proprietary",
     "homepage": "https://77.me",
-    "keywords": ["openmage", "payment", "cryptocurrency", "checkout"],
+    "keywords": [
+        "openmage",
+        "payment",
+        "cryptocurrency",
+        "checkout"
+    ],
     "require": {
         "php": "^8.1",
         "ext-ctype": "*",
@@ -17,8 +22,14 @@
     },
     "extra": {
         "map": [
-            ["app/code/local/Pay77/Gateway", "app/code/local/Pay77/Gateway"],
-            ["app/etc/modules/Pay77_Gateway.xml", "app/etc/modules/Pay77_Gateway.xml"]
+            [
+                "app/code/local/Pay77/Gateway",
+                "app/code/local/Pay77/Gateway"
+            ],
+            [
+                "app/etc/modules/Pay77_Gateway.xml",
+                "app/etc/modules/Pay77_Gateway.xml"
+            ]
         ]
     }
 }

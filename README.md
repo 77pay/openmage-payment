@@ -1,6 +1,10 @@
 # 77 Pay for OpenMage
 
-Accept one-time cryptocurrency payments through hosted 77 Pay checkout. Orders update automatically after payment, even if the buyer closes the checkout page.
+Customers choose a cryptocurrency and network on the [77 Pay](https://77.me) payment page. You can enable automatic conversion to stablecoins to reduce exposure to price swings.
+
+- **Processing fees** range from **0.3% to 1%** per transaction. The minimum payment is the equivalent of USD 1.
+- **Supported assets** include Bitcoin (BTC), Ethereum (ETH), Tether (USDT), USD Coin (USDC), Solana (SOL), Toncoin (TON), Litecoin (LTC), Monero (XMR), BNB, TRON (TRX) and DAI.
+- **Networks** include Bitcoin, Ethereum (ERC-20), TRON (TRC-20), BNB Smart Chain (BEP-20), Solana, Polygon, Arbitrum and TON. Available networks depend on the asset and merchant settings.
 
 Tested on OpenMage 20.19.6 with standard checkout. Original Magento CE 1.9 compatibility has not been verified.
 
@@ -12,7 +16,7 @@ In an OpenMage project configured with the Magento Composer Installer, run:
 composer require 77pay/openmage-payment:^1.1
 ```
 
-The installer must deploy to your store root. Confirm that app/etc/modules/Pay77_Gateway.xml and app/code/local/Pay77/Gateway are present. For manual installation, copy the app/ directory from the [release ZIP](https://github.com/77pay/77pay-plugins/raw/01b1ecbeeae479d2e2a63b1930da12b6d3ec48a6/releases/1.1.0/77pay-openmage-1.1.0.zip) instead. Use only one installation method.
+The installer must deploy to your store root. Confirm that app/etc/modules/Pay77_Gateway.xml and app/code/local/Pay77/Gateway are present. For manual installation, copy the app/ directory from the [release ZIP](https://github.com/77pay/77pay-plugins/raw/main/releases/1.1.0/77pay-openmage-1.1.0.zip) instead. Use only one installation method.
 
 ## Configuration
 
